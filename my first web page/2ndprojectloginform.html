@@ -1,0 +1,85 @@
+<html>
+<head>
+<title>loginform</title>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:  lightblue ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.form{
+    width: 350px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    gap: 8px;
+    padding-bottom: 50px;
+    
+}
+.user img{
+    width: 50px;
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  
+    
+}
+.field input{
+    width: 100%;
+    outline: none;
+    border: 2px solid violet;
+    border-radius: 5px;
+    padding: 8px;
+
+}
+input:focus{
+    border-color:lightgreen;
+}
+button{
+    border: none;
+    outline: none;
+    background-color: violet;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    opacity: 0.8;
+}
+button:hover{
+    opacity: 1;
+}
+
+</style>
+</head>
+<body>
+    <div class="form">
+        <div class="user">
+            <img src="loginlogopic.jpg">
+        </div>
+        <div class="field">
+            <label>email</label>
+            <input type="text" placeholder="xyz@email.com">
+        </div>
+        <div class="field">
+            <label>password</label>
+            <input type="password" placeholder="*********">
+        </div>
+        <button>login</button>
+
+
+    </div>
+</body>
+
+</html>
